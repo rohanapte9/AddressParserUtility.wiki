@@ -47,3 +47,4 @@ Testing is done in automated way using pytest framework.
 This file contains the tests that are fetching test data from csv files.
 The tests are calling the DataCleanerUtility with various address strings and verifying the response against the expected values as per csv.
 Logs for these tests are stored in separate log folder ("Logs") with unique files for each test run.
+Logging part is handled by `logger\Logger.py`
