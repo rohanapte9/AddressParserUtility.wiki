@@ -35,9 +35,9 @@ This file contains the actual solution.
 This is where the actual processing is done.
 
 This utility can be exported in any other python file for the use.
-`from DataCleanerUtility import CleanAddress`
-`cleanaddress = CleanAddress()`
-`response=cleanaddress.Perform("Calle 39 No 1540")`
+* `from DataCleanerUtility import CleanAddress`
+* `cleanaddress = CleanAddress()`
+* `response=cleanaddress.Perform("Calle 39 No 1540")`
 
 
 ### `Testing of the Solution`
