@@ -24,8 +24,11 @@ An address provider returns addresses only with concatenated street names and nu
 
 ### `Solution`
 This solution is based upon Python's Regular Expressions.
-Two regular expression based patterns are prepared in order to match all the possible inputs.
-The parsing of the address string is done, based on which type of pattern it matches.
+* Two regular expression based patterns are prepared in order to match all the possible inputs.
+* The parsing of the address string is done, based on which type of pattern it matches.
+* Following are the patterns
+> 1. re.compile("(\D+\s?){1,10}(,)?[0-9]{1,4}(\s?\D+)?")
+> 1. re.compile("[0-9]{1,4}(,)?(\D+\s?){1,10}")
 
 `scr/DataCleanerUtility.py`
 This file contains the actual solution.
