@@ -29,8 +29,8 @@ The parsing of the address string is done, based on which type of pattern it mat
 
 `scr/DataCleanerUtility.py`
 This file contains the actual solution.
-_Class: CleanAddress_
-_Method: Perform_
+* _Class: CleanAddress_
+* _Method: Perform_
 
 This is where the actual processing is done.
 
