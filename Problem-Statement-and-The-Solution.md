@@ -23,7 +23,7 @@ Consider other countries (complex cases)
 "Calle 39 No 1540" -> {"street": "Calle 39", "housenumber": "No 1540"}
 
 
-### `**Solution**`
+### `Solution`
 This solution is based upon Python's Regular Expressions.
 There are two regular expression based patterns are prepared in order to match all the possible inputs.
 The parsing of the address string is done, based on which type of pattern it matches.
@@ -41,10 +41,10 @@ This utility can be exported in any other python file for the use.
 `response=cleanaddress.Perform("Calle 39 No 1540")`
 
 
-### `**Testing of the Solution**`
+### `Testing of the Solution`
 Testing is done in automated way using pytest framework.
 
 `test/TestAddressLine.py`
 This file contains the tests that are fetching test data from csv files.
 The tests are calling the DataCleanerUtility with various address strings and verifying the response against the expected values as per csv.
-Logs for these tests are stored in separate log folder ("Logs"
+Logs for these tests are stored in separate log folder ("Logs") with unique files for each test run.
