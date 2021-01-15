@@ -24,7 +24,7 @@ An address provider returns addresses only with concatenated street names and nu
 
 ### `Solution`
 This solution is based upon Python's Regular Expressions.
-There are two regular expression based patterns are prepared in order to match all the possible inputs.
+Two regular expression based patterns are prepared in order to match all the possible inputs.
 The parsing of the address string is done, based on which type of pattern it matches.
 
 `scr/DataCleanerUtility.py`
